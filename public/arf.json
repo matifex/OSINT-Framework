@@ -12872,7 +12872,7 @@
               "name": "LOCATE.photo (R)",
               "type": "url",
               "url": "https://locate.photo/en",
-              "description": "Estimates where a photo was taken from what it shows (signs, buildings, vegetation, terrain), without needing GPS data. Marks each clue on the image and gives coordinates with a search radius.",
+              "description": "Purpose-built AI for photo geolocation: finds where a picture was taken from what it shows (signs, buildings, vegetation, terrain), even without GPS data. Every clue is marked on the image and the result is double-checked; output includes coordinates with a search radius. First photo free.",
               "status": "live",
               "pricing": "freemium",
               "bestFor": "Getting a first location estimate for a photo without metadata",
